@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Primeiro JS</title>
+</head>
+<body>
+    
+    <h1>Aprendendo JavaScript</h1>
+    
+    <p id="mensagem">Texto original</p>
+    
+    <button onclick="operadoresRelacionais()">Clique aqui</button>
+    <button onclick="alterarTexto2()">Clique aqui</button>
+    <button onclick="alterarTexto3()">Clique aqui</button>
+ <button onclick = "operadoresAritmeticos()">Clique aqui</button>
+
+    <script>
+        function alterarTexto1() {
+            document.getElementById("mensagem").innerText =
+            "Agora a página ficou interativa!";
+        }
+        function alterarTexto2() {
+            document.getElementById("mensagem").innerText =
+            "1EMTI";
+        } 
+        function alterarTexto3() {
+            document.getElementById("mensagem").innerText =
+            "2EMTI";
+        }  
+        
+       
+        
+        function operadoresAritmeticos() {
+
+        let a = 10;
+        let b = 5;
+        let soma = a + b;           // Adição
+        let subtracao = a - b;     // Subtração
+        let multiplicacao = a *b; // Multiplicação
+        let divisao = a / b;     // Divisão
+
+        document.getElementById("mensagem").innerText =
+        "Comparações executadas. Veja o console";
+        }
+    
+        function operadoresRelacionais() {
+        let x = 5;
+        let y = 10;
+        
+        console.log(x == y); // Retorna false (igualdade)0
+        console.log(x != y); // Retorna true (diferença)
+        console.log(x > y);  // Retorna false (maior que)
+        console.log(x < y);  // Retorna true (menor que)
+        console.log(x >= y); // Retorna false (maior ou igual a)
+        console.log(x <= y); // Retorna true (menor ou igual a)
+
+        document.getElementById("mensagem").innerText =
+        "Comparações executadas. Veja o console."; 
+        
+       }
+    </script>
+
+</body>
+</html>
